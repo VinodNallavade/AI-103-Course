@@ -24,3 +24,11 @@ Pre
 2. Python
 3. Azure Subscription
 4. Azure foundary service with openai model
+
+
+
+installtions
+environemtn in Python
+git commands
+.gitignore
+remote and local resposities

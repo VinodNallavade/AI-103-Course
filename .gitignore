@@ -426,3 +426,6 @@ FodyWeavers.xsd
 #*.lscache
 
 config.json
+
+
+code/.venv/*
