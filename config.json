@@ -1,0 +1,10 @@
+{
+
+ "SQLConnection": {
+    "host": "azreswlsvr.database.windows.net",
+    "user": "sqladmin",
+    "password": "Admin@123456",
+    "database": "abc"
+  }
+
+}

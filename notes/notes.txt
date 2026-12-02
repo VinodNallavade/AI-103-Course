@@ -1,0 +1,26 @@
+Create your GITHUb Account and Repo
+
+
+
+
+
+Install git
+https://git-scm.com/install/windows
+
+
+
+Set configuration
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+
+
+Cloning
+github -clone "repo url"
+
+
+Pre
+
+1. VS Code
+2. Python
+3. Azure Subscription
+4. Azure foundary service with openai model
