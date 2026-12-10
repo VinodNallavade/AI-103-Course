@@ -1,2 +1,20 @@
-openai
+#Python
 dotenv
+
+
+# Openai
+openai
+
+
+
+# anthropic
+anthropic
+
+
+
+
+#Microsoft to work with foundary
+azure-ai-projects
+azure-identity
+
+pydantic
