@@ -1,0 +1,9 @@
+Contoso Technologies - Leave Policy
+
+    Employees receive 24 days of annual leave.
+    Employees receive 12 days of sick leave.
+    A maximum of 8 annual leave days can be
+    carried forward to the next year.
+
+    Employees become eligible for annual leave
+    after completing 90 days of employment.

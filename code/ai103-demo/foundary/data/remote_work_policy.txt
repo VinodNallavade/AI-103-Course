@@ -1,0 +1,9 @@
+Contoso Technologies - Remote Work Policy
+
+    Employees can work remotely 3 days per week.
+
+    Employees must attend the office on Tuesdays
+    and Thursdays.
+
+    Employees receive INR 1500 per month
+    as internet reimbursement.
