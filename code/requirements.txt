@@ -13,3 +13,8 @@ azure-ai-projects
 azure-identity
 pydantic
 
+
+
+agent-framework
+agent-framework-foundry
+

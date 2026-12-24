@@ -325,9 +325,9 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 12479.27066232533,
-			"y": 2086.4283457650017,
-			"z": 0.08170746559297395,
+			"x": 17680.955370991265,
+			"y": 1075.7400704294027,
+			"z": 0.05554398049717995,
 			"meta": {},
 			"id": "camera:page:page",
 			"typeName": "camera"
@@ -607,10 +607,8 @@
 		{
 			"editingShapeId": null,
 			"croppingShapeId": null,
-			"selectedShapeIds": [
-				"shape:TrcLRdOVxNI5oE7oKBiBF"
-			],
-			"hoveredShapeId": "shape:TrcLRdOVxNI5oE7oKBiBF",
+			"selectedShapeIds": [],
+			"hoveredShapeId": null,
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -1527,8 +1525,8 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 1862,
-				"h": 558
+				"w": 1562,
+				"h": 909
 			},
 			"insets": [
 				false,
@@ -1545,7 +1543,7 @@
 			"isFocused": true,
 			"devicePixelRatio": 1,
 			"isCoarsePointer": false,
-			"isHoveringCanvas": true,
+			"isHoveringCanvas": null,
 			"openMenus": [],
 			"isChangingStyle": false,
 			"isReadonly": false,
